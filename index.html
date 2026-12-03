@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="de-AT" data-site="at">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Überstunden 2026 &amp; Aktivpension 2027: Was netto übrig bleibt (Rechner)</title>
+<meta name="description" content="Österreich-Rechner: 15 Überstunden bzw. 170 € steuerfrei 2026, Feiertagsarbeit bis 400 €, und ab 2027 die Aktivpension mit 1.250 € Freibetrag pro Monat und ohne Pensionsversicherungsbeitrag. Mit Lohnsteuer-Tarif 2026, SV-Beiträgen und Beispielen.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/at-calc/">
+<link rel="alternate" hreflang="de-AT" href="https://jwrkh0943-ctrl.github.io/at-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#8c2f39">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AktivPlus Rechner">
+<meta property="og:title" content="Überstunden 2026 &amp; Aktivpension 2027: Was netto übrig bleibt">
+<meta property="og:description" content="170 € Überstundenzuschlag steuerfrei 2026, 400 € für Sonn- und Feiertagsarbeit, ab 2027 zusätzlich 1.250 € pro Monat Freibetrag und kein Pensionsversicherungsbeitrag ab dem Regelpensionsalter.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/at-calc/">
+<meta property="og:locale" content="de_AT">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238c2f39'/%3E%3Ctext x='32' y='45' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+  :root{--brand:#8c2f39;--brand-dark:#77262f;--brand-soft:#f8ebec;--accent:#1d5f74;--accent-soft:#e8f2f6}
+  @media (prefers-color-scheme: dark){:root{--brand:#f0a3aa;--brand-dark:#d98b93;--brand-soft:#2a1417;--accent:#7fc6dc;--accent-soft:#0f2630}}
+  .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--ink-2);font-weight:600}
+  .badge b{color:var(--brand);font-weight:800}
+  .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+  @media(max-width:640px){.two-col{grid-template-columns:1fr}}
+  .stat-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+  .stat-card .t{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--sub)}
+  .stat-card .v{font-size:25px;font-weight:820;letter-spacing:-.03em;margin-top:4px}
+  .stat-card .n{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.5}
+  .bar-track{height:10px;border-radius:999px;background:var(--bg-soft);overflow:hidden;margin-top:10px;border:1px solid var(--line)}
+  .bar-fill{height:100%;background:linear-gradient(90deg,var(--brand),var(--accent));width:0}
+  .bar-legend{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub);margin-top:4px}
+  .tag{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Überstunden- und Aktivpensionsrechner Österreich 2026/2027",
+  "url":"https://jwrkh0943-ctrl.github.io/at-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":"de-AT",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+  "description":"Berechnet Überstundenentgelt, den steuerfreien Zuschlag nach § 68 EStG (2026: erste 15 Überstunden bis 170 Euro, 2027: erste 10 bis 120 Euro), den 400-Euro-Freibetrag für Sonn-, Feiertags- und Nachtarbeit sowie ab 2027 den Aktivitätsfreibetrag von 1.250 Euro pro Monat und den Entfall des Dienstnehmerbeitrags zur Pensionsversicherung.",
+  "featureList":["Steuerfreier Überstundenzuschlag 2026: 15 Stunden, max. 170 Euro","Steuerfreier Überstundenzuschlag 2027: 10 Stunden, max. 120 Euro","§ 68 Abs. 1: 400 Euro monatlich für Sonn-, Feiertags- und Nachtarbeit","Aktivitätsfreibetrag ab 2027: 1.250 Euro pro Monat bzw. 15.000 Euro pro Jahr","Entfall des Dienstnehmerbeitrags zur Pensionsversicherung (10,25 %) ab 2027","Lohnsteuer-Tarif 2026 und Sozialversicherungsbeiträge"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"AktivPlus Rechner","item":"https://jwrkh0943-ctrl.github.io/at-calc/"},
+    {"@type":"ListItem","position":2,"name":"Überstunden und Aktivpension","item":"https://jwrkh0943-ctrl.github.io/at-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Wie viel bleibt 2026 von Überstunden steuerfrei?","acceptedAnswer":{"@type":"Answer","text":"Für Lohnzahlungszeiträume nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 sind die Zuschläge für die ersten 15 Überstunden im Monat steuerfrei, höchstens 50 Prozent des Grundlohns und insgesamt höchstens 170 Euro pro Monat. Steuerfrei ist nur der Zuschlag, nicht der Grundlohn für die Überstunde."}},
+    {"@type":"Question","name":"Was ändert sich 2027 bei Überstunden?","acceptedAnswer":{"@type":"Answer","text":"Ab 2027 sinkt die Begünstigung auf die ersten 10 Überstunden im Monat und höchstens 120 Euro. Die Zahl der begünstigten Stunden wird also schrittweise vom ursprünglichen Ausmaß wieder zurückgeführt."}},
+    {"@type":"Question","name":"Was sind die 400 Euro nach § 68 EStG?","acceptedAnswer":{"@type":"Answer","text":"Schmutz-, Erschwernis- und Gefahrenzulagen, Zuschläge für Sonntags-, Feiertags- und Nachtarbeit, damit zusammenhängende Überstundenzuschläge und das Feiertagsarbeitsentgelt sind insgesamt bis 400 Euro monatlich steuerfrei. Dieser Freibetrag gilt zusätzlich zum Überstundenfreibetrag."}},
+    {"@type":"Question","name":"Wer bekommt die Aktivpension ab 2027?","acceptedAnswer":{"@type":"Answer","text":"Personen, die das gesetzliche Regelpensionsalter erreicht haben und entweder die Alterspension aufschieben oder neben einer eigenen Alterspension weiterarbeiten. Der Dienstnehmerbeitrag zur Pensionsversicherung von 10,25 Prozent entfällt, der Dienstgeberbeitrag von 12,55 Prozent bleibt."}},
+    {"@type":"Question","name":"Wie hoch ist der Aktivitätsfreibetrag?","acceptedAnswer":{"@type":"Answer","text":"Bis zu 1.250 Euro pro Monat bzw. 15.000 Euro pro Kalenderjahr, maximal in Höhe der begünstigten aktiven Einkünfte. Er gilt für volle Monate mit begünstigten Einkünften und muss mit dem Formular E35 beantragt werden."}},
+    {"@type":"Question","name":"Zählt eine Korridorpension für die Aktivpension?","acceptedAnswer":{"@type":"Answer","text":"Nein. Maßgeblich ist das Erreichen des gesetzlichen Regelpensionsalters. Eine vorzeitige Pension wie die Korridorpension vermittelt noch keinen Anspruch auf den Aktivitätsfreibetrag."}},
+    {"@type":"Question","name":"Werden Überstunden auch sozialversichert?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Steuerfreiheit ändert nichts an der Sozialversicherungspflicht. Überstundenentgelt ist in der Kranken-, Pensions-, Unfall- und Arbeitslosenversicherung beitragspflichtig, bis zur Höchstbeitragsgrundlage von 6.930 Euro monatlich im Jahr 2026."}},
+    {"@type":"Question","name":"Gilt der Freibetrag auch für Selbständige?","acceptedAnswer":{"@type":"Answer","text":"Ja, der Aktivitätsfreibetrag erfasst auch Einkünfte aus selbständiger Arbeit, Gewerbebetrieb sowie Land- und Forstwirtschaft. Bei betrieblichen Einkünften wird er in der Steuererklärung beantragt, nicht in der Lohnverrechnung."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Zum Rechner</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">€</span><span class="full">AktivPlus Rechner</span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="#calc" aria-current="page">Rechner</a>
+      <a href="#regeln" class="opt">Regeln</a>
+      <a href="#aktivpension" class="opt">Aktivpension</a>
+      <a href="#faq">FAQ</a>
+      <a href="#quellen">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>Österreich · Stand 4. Dezember 2026</span>
+    <h1>Überstunden und Weiterarbeit nach 60: Was <span class="hl">2026</span> und ab 2027 netto übrig bleibt.</h1>
+    <p class="lede">2026 sind die ersten <b>15 Überstunden</b> mit bis zu <b>170 €</b> Zuschlag steuerfrei, Feiertagsarbeit bis <b>400 €</b>. Ab 2027 kommt die <b>Aktivpension</b>: 1.250 € Freibetrag pro Monat und kein Pensionsversicherungsbeitrag mehr ab dem Regelpensionsalter. Hier rechnen Sie beides durch.</p>
+    <div class="hero-meta">
+      <span>✅ Geprüft gegen BMF, RIS, Sozialministerium (4.12.2026)</span>
+      <span>🔒 Rechnet im Browser – keine Datenübertragung</span>
+      <span>🇦🇹 Lohnsteuertarif 2026, SV-Werte 2026</span>
+    </div>
+    <div class="badge-row">
+      <span class="badge">2026: <b>15 Std.</b> / <b>170 €</b> steuerfrei</span>
+      <span class="badge">§ 68: <b>400 €</b> für Sonn-/Feiertag/Nacht</span>
+      <span class="badge">2027: <b>1.250 €</b>/Monat Aktivfreibetrag</span>
+      <span class="badge">2027: <b>−10,25 %</b> PV-Beitrag</span>
+    </div>
+  </section>
+
+  <div class="answer" id="answer" aria-live="polite">
+    <div class="big"><small>Steuerfrei von deinen Überstunden</small><span id="ansFree">—</span></div>
+    <div class="txt" id="ansText">Gib dein Monatsbrutto und die Überstunden ein.</div>
+  </div>
+
+  <section class="section" id="calc">
+    <h2>Deine Zahlen</h2>
+    <p class="sub">Monatswerte in Euro. Steuerfrei ist immer nur der Zuschlag – der Grundlohn für die Überstunde bleibt steuerpflichtig.</p>
+
+    <div class="calc-wrap">
+      <div class="card calc-card">
+        <h2>Eingaben</h2>
+        <p class="calc-sub">Standard: 38,5 Wochenstunden, 50 % Zuschlag, 12 Überstunden.</p>
+
+        <div class="field">
+          <label for="gross">Monatsbrutto <span class="hint">laufender Bezug, ohne Sonderzahlungen</span></label>
+          <div class="input-row"><input id="gross" type="number" inputmode="decimal" min="0" step="50" value="3500"><span class="unit">€ / Monat</span></div>
+          <div class="chips" data-target="gross">
+            <button class="chip" data-v="2500" type="button">2.500</button>
+            <button class="chip" data-v="3500" type="button">3.500</button>
+            <button class="chip" data-v="5000" type="button">5.000</button>
+            <button class="chip" data-v="6930" type="button">6.930 (HBGl)</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="hours">Wochenarbeitszeit <span class="hint">laut Kollektivvertrag</span></label>
+          <div class="input-row"><input id="hours" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="38.5"><span class="unit">Std. / Woche</span></div>
+        </div>
+
+        <div class="field">
+          <label for="ot">Überstunden im Monat</label>
+          <div class="input-row"><input id="ot" type="number" inputmode="numeric" min="0" max="120" step="1" value="12"><span class="unit">Stunden</span></div>
+          <div class="chips" data-target="ot">
+            <button class="chip" data-v="5" type="button">5</button>
+            <button class="chip" data-v="10" type="button">10</button>
+            <button class="chip" data-v="15" type="button">15</button>
+            <button class="chip" data-v="20" type="button">20</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="rate">Zuschlag <span class="hint">50 % ist der gesetzliche Standard für die Begünstigung</span></label>
+          <div class="input-row"><input id="rate" type="number" inputmode="numeric" min="0" max="200" step="5" value="50"><span class="unit">%</span></div>
+          <div class="field-note">Über 50 % Grundlohn ist der Mehrbetrag steuerpflichtig – die Begünstigung deckelt bei 50 %.</div>
+        </div>
+
+        <div class="field">
+          <label for="special">Sonn-, Feiertags- und Nachtzuschläge <span class="hint">inkl. Feiertagsarbeitsentgelt, € pro Monat</span></label>
+          <div class="input-row"><input id="special" type="number" inputmode="decimal" min="0" step="10" value="0"><span class="unit">€ / Monat</span></div>
+          <div class="field-note">Fällt in den 400-€-Freibetrag nach § 68 Abs. 1 EStG.</div>
+        </div>
+
+        <label class="check" for="specialOt"><input id="specialOt" type="checkbox"><span>Die Überstunden fallen an Sonn-/Feiertagen oder nachts an<small>Dann zählen die Zuschläge zuerst in den 400-€-Freibetrag, nicht in die 15-Stunden-Begünstigung.</small></span></label>
+
+        <div class="field">
+          <label for="year">Jahr</label>
+          <div class="input-row"><select id="year">
+            <option value="2026" selected>2026 – 15 Stunden / 170 €</option>
+            <option value="2027">2027 – 10 Stunden / 120 € + Aktivpension</option>
+          </select></div>
+        </div>
+
+        <label class="check" for="pension"><input id="pension" type="checkbox"><span>Ich habe das Regelpensionsalter erreicht<small>Ab 2027 entfällt dann der Dienstnehmerbeitrag zur Pensionsversicherung (10,25 %).</small></span></label>
+
+        <div class="field">
+          <label for="sv">Dienstnehmeranteil Sozialversicherung <span class="hint">Standardwert, anpassbar</span></label>
+          <div class="input-row"><input id="sv" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="18.07"><span class="unit">%</span></div>
+          <div class="field-note">Üblich sind rund 18,07 % inkl. AK-Umlage, Wohnbauförderung und Nebenbeiträgen. Unfallversicherung und Wohnbauförderung sind gedeckelt.</div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">Ergebnis kopieren</button>
+          <button class="btn btn-ghost" id="resetBtn" type="button">Zurücksetzen</button>
+        </div>
+        <p class="field-note" style="margin-top:10px">Nichts wird hochgeladen. Alle Zahlen bleiben in diesem Tab.</p>
+      </div>
+
+      <div class="card result-card" id="result">
+        <div class="result-head">
+          <div class="rh-label">Netto-Vorteil pro Monat</div>
+          <div class="rh-value" id="bigNet">—</div>
+          <div class="rh-sub" id="bigSub">aus Steuerbefreiung und Aktivpension</div>
+          <span class="rh-pill" id="bigPill">—</span>
+        </div>
+        <div class="result-body">
+          <ul class="kpis">
+            <li class="kpi"><dt>Überstundenentgelt</dt><dd id="kOt">—</dd></li>
+            <li class="kpi"><dt>davon steuerfrei</dt><dd id="kFree" class="pos">—</dd></li>
+            <li class="kpi"><dt>Netto zusätzlich</dt><dd id="kExtra">—</dd></li>
+          </ul>
+
+          <table class="result-tbl">
+            <thead><tr><th>Position</th><th class="r">Betrag</th></tr></thead>
+            <tbody>
+              <tr><td>Stundenlohn<small id="rHourlyNote">Monatsbrutto ÷ (Wochenstunden × 4,33)</small></td><td class="r" id="rHourly">—</td></tr>
+              <tr><td>Grundlohn für Überstunden<small id="rBaseNote">12 × 1 Std.</small></td><td class="r" id="rBase">—</td></tr>
+              <tr><td>Überstundenzuschlag</td><td class="r" id="rSur">—</td></tr>
+              <tr><td>Steuerfreier Zuschlag<small id="rFreeNote">15 Stunden, max. 50 %, max. 170 €</small></td><td class="r" id="rFree">—</td></tr>
+              <tr><td>Steuerpflichtiger Teil der Überstunden</td><td class="r" id="rTaxable">—</td></tr>
+              <tr><td>Sozialversicherung auf das Überstundenentgelt<small id="rSvNote">18,07 % Dienstnehmeranteil</small></td><td class="r" id="rSv">—</td></tr>
+              <tr><td>Lohnsteuer auf den steuerpflichtigen Teil<small id="rTaxNote">Grenzsteuersatz</small></td><td class="r" id="rTax">—</td></tr>
+              <tr class="total"><td>Netto vom Überstundenentgelt</td><td class="r" id="rNet">—</td></tr>
+              <tr><td>Aktivpensions-Bonus<small id="rActNote">Freibetrag und PV-Beitrag, ab 2027</small></td><td class="r" id="rAct">—</td></tr>
+            </tbody>
+          </table>
+
+          <div class="callout" id="calcNote">Steuerfrei ist nur der Zuschlag. Der Grundlohn bleibt in jedem Fall steuerpflichtig.</div>
+
+          <h3 style="font-size:14px;margin:18px 0 6px">Auslastung des 400-€-Freibetrags</h3>
+          <div class="bar-track"><div class="bar-fill" id="poolBar"></div></div>
+          <div class="bar-legend"><span id="poolUsed">0 € genutzt</span><span>400 € § 68 Abs. 1</span></div>
+        </div>
+        <div class="result-foot"><span id="footYear">2026 · 15 Stunden / 170 €</span><span>§ 68 EStG · § 105a EStG</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="prose">
+      <h2>2026 gegen 2027 – dasselbe Gehalt, zwei Rechtslagen</h2>
+      <p>Die Begünstigung für Überstunden wird 2027 kleiner, dafür kommt für ältere Arbeitnehmer die Aktivpension dazu. Die Tabelle rechnet deine Eingaben durch beide Jahre.</p>
+      <div class="tbl-wrap">
+        <table class="srctbl">
+          <thead><tr><th>Position</th><th class="r">2026</th><th class="r">2027</th><th class="r">Unterschied</th></tr></thead>
+          <tbody id="cmpBody"><tr><td colspan="4">Rechnet …</td></tr></tbody>
+        </table>
+      </div>
+      <p class="small">Für 2027 sind die Tarifstufen noch nicht valorisiert; gerechnet wird mit den Tarifgrenzen 2026. Die Aktivpension wird nur angesetzt, wenn du „Regelpensionsalter erreicht“ angekreuzt hast.</p>
+    </div>
+  </section>
+
+  <section class="section" id="regeln">
+    <div class="prose">
+      <h2>Was 2026 gilt – und warum die 170 € nicht 170 € Netto sind</h2>
+      <p>Die Novelle zum Einkommensteuergesetz (BGBl. I Nr. 4/2026, kundgemacht am 18. Februar 2026, anzuwenden ab 1. Jänner 2026) hat zwei Dinge klargestellt bzw. verlängert:</p>
+      <ul class="bd-list">
+        <li><b>Feiertagsarbeitsentgelt</b> ist ausdrücklich in den Freibetrag nach § 68 Abs. 1 EStG aufgenommen. Zusammen mit Schmutz-, Erschwernis- und Gefahrenzulagen, Sonntags-, Feiertags- und Nachtzuschlägen sowie damit zusammenhängenden Überstundenzuschlägen sind das <b>insgesamt bis 400 € monatlich steuerfrei</b>.</li>
+        <li><b>Die ersten 15 Überstunden</b> im Monat bleiben 2026 begünstigt: höchstens 50 % des Grundlohns und insgesamt höchstens <b>170 € monatlich</b>. Ohne die Novelle wären es 2026 nur 120 € gewesen.</li>
+        <li>Ab <b>2027</b> gilt wieder die ursprüngliche Regel: die ersten <b>10 Überstunden</b>, maximal <b>120 €</b>.</li>
+      </ul>
+      <p>Steuerfrei ist nur der <b>Zuschlag</b>, nicht der Grundlohn. Bei 3.500 € Monatsbrutto und 38,5 Wochenstunden liegt der Stundenlohn bei rund 21 €. Eine Überstunde mit 50 % Zuschlag bringt 31,50 € – steuerfrei sind davon höchstens die 10,50 € Zuschlag, und auch die nur bis zum Monatsdeckel.</p>
+      <div class="formula">Stundenlohn = Monatsbrutto ÷ (Wochenstunden × 4,33)
+Steuerfrei = min(Überstunden, 15) × Stundenlohn × min(Zuschlag, 50 %), max. 170 €
+Beispiel: 12 × 21,00 × 50 % = 126,00 € → zur Gänze steuerfrei</div>
+      <p>Sozialversicherung kennt keine Ausnahme: Das gesamte Überstundenentgelt ist beitragspflichtig, 2026 bis zur Höchstbeitragsgrundlage von <b>6.930 € monatlich</b>. Die Steuerbefreiung spart also Lohnsteuer, nicht SV-Beitrag.</p>
+
+      <h3>Zusätzlich oder nicht?</h3>
+      <p>Der 400-€-Freibetrag nach § 68 Abs. 1 und der Überstundenfreibetrag nach § 68 Abs. 2 sind <b>zwei getrennte Töpfe</b>. Wer im Monat sowohl Nachtzuschläge als auch gewöhnliche Überstunden hat, kann beides nutzen – in der Praxis sind das bis zu 400 € plus 170 €. Werden die Überstunden an Sonn- oder Feiertagen geleistet, gehören die Zuschläge aber zuerst in den 400-€-Topf; der Rechner berücksichtigt das über die Checkbox.</p>
+    </div>
+  </section>
+
+  <section class="section" id="aktivpension">
+    <div class="prose">
+      <h2>Aktivpension ab 1. Jänner 2027</h2>
+      <p>Wer das gesetzliche Regelpensionsalter erreicht hat und weiterarbeitet, wird ab 2027 doppelt entlastet. Die Regeln stehen in § 105a EStG (BGBl. I Nr. 88/2026, kundgemacht am 16. Oktober 2026) und im Sozialversicherungsrecht.</p>
+      <div class="two-col">
+        <div class="stat-card">
+          <div class="t">Steuer</div>
+          <div class="v">1.250 € / Monat</div>
+          <div class="n">Aktivitätsfreibetrag, maximal 15.000 € pro Jahr und höchstens in Höhe der begünstigten aktiven Einkünfte. Beantragung mit Formular E35, für volle Monate.</div>
+        </div>
+        <div class="stat-card">
+          <div class="t">Sozialversicherung</div>
+          <div class="v">−10,25 %</div>
+          <div class="n">Der Dienstnehmerbeitrag zur Pensionsversicherung entfällt. Der Dienstgeberbeitrag von 12,55 % bleibt. Beitragsgrundlage 2026: max. 6.930 € monatlich.</div>
+        </div>
+      </div>
+      <p style="margin-top:14px">Begünstigt sind zwei Gruppen: <b>Aufschieber</b>, die den Pensionsantritt über das Regelpensionsalter hinaus verschieben, und <b>Zuverdiener</b>, die neben einer eigenen Alterspension weiterarbeiten. Eine Korridorpension oder eine Hinterbliebenenpension allein genügt nicht. Für Zuverdiener müssen zusätzlich die Mindestversicherungsmonate erfüllt sein – 2027 bei Männern 480 Monate, bei Frauen 408 Monate, ansteigend bis 480 im Jahr 2033.</p>
+      <p>Der Freibetrag ist <b>kein pauschaler Steuerbonus von 1.250 €</b>. Er senkt die Bemessungsgrundlage; die tatsächliche Ersparnis hängt vom Grenzsteuersatz ab. Bei 40 % Grenzsteuersatz sind 15.000 € Freibetrag rund 6.000 € Steuer pro Jahr, bei 30 % rund 4.500 €.</p>
+      <div class="callout">Nicht anrechenbar sind Einkünfte, die schon nach § 67 (Sonderzahlungen) oder § 68 (Zulagen und Zuschläge) begünstigt sind. Wer den Freibetrag in der Lohnverrechnung nutzt, braucht eine Erklärung gegenüber dem Arbeitgeber (E35) und Nachweise, etwa einen Versicherungsdatenauszug.</div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="prose">
+      <h2>Häufige Fragen</h2>
+      <div class="faq">
+        <details open><summary>Bekomme ich 170 € mehr aufs Konto?</summary><p>Nein. Die 170 € sind die steuerfreie Bemessungsgrundlage, nicht die Ersparnis. Bei 40 % Grenzsteuersatz spart das rund 68 € Lohnsteuer im Monat. Der Zuschlag bleibt außerdem sozialversicherungspflichtig.</p></details>
+        <details><summary>Zählen alle Überstunden für die 15-Stunden-Grenze?</summary><p>Nur Überstunden im Sinne des § 68 Abs. 4 EStG, also Arbeitszeit über die Normalarbeitszeit hinaus. Mehrarbeit, die schon durch Zeitausgleich abgegolten ist, zählt nicht. Überstunden an Sonn- und Feiertagen werden zuerst im 400-€-Freibetrag berücksichtigt.</p></details>
+        <details><summary>Gilt die Begünstigung auch bei Teilzeit?</summary><p>Ja. Maßgeblich ist die vereinbarte Normalarbeitszeit. Wer 25 statt 38,5 Stunden arbeitet, hat eine niedrigere Normalarbeitszeit und damit früher Überstunden – der Zuschlag wird aber vom tatsächlichen Stundenlohn gerechnet.</p></details>
+        <details><summary>Was passiert mit dem 13. und 14. Gehalt?</summary><p>Überstundenentgelt ist laufender Bezug und zählt nicht zum Jahressechstel. Der Rechner betrachtet nur laufende Monatsbezüge, keine Sonderzahlungen.</p></details>
+        <details><summary>Muss ich den Aktivitätsfreibetrag beantragen?</summary><p>Ja, automatisch gibt es ihn nicht. Arbeitnehmer machen die Erklärung mit Formular E35 beim Arbeitgeber, Selbständige in der Steuererklärung. Der Freibetrag gilt nur für volle Monate mit begünstigten Einkünften.</p></details>
+        <details><summary>Wie genau ist die Steuer im Rechner?</summary><p>Gerechnet wird der Tarif nach § 33 EStG 2026 auf das Jahresbrutto abzüglich Sozialversicherung, ohne Absetzbeträge und Werbungskosten. Das Ergebnis ist eine gute Näherung für den Grenzsteuersatz, nicht die endgültige Lohnverrechnung.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quellen">
+    <div class="prose">
+      <h2>Quellen</h2>
+      <ul class="bd-list">
+        <li><a href="https://www.bmf.gv.at/themen/steuern/aktivpension.html" rel="noopener">BMF: Aktivpension – FAQ zum Aktivitätsfreibetrag</a> – 1.250 €/Monat, 15.000 €/Jahr, ab 1. Jänner 2027, E35, Ausschluss von § 67/§ 68.</li>
+        <li><a href="https://www.sozialministerium.gv.at/Themen/Soziales/Sozialversicherung/Aktivpension.html" rel="noopener">Sozialministerium: Aktivpension</a> – Entfall des Dienstnehmerbeitrags von 10,25 %, Dienstgeberbeitrag 12,55 %.</li>
+        <li><a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10004570&amp;Paragraf=68" rel="noopener">RIS: § 68 EStG 1988</a> – 400 € Freibetrag, Überstundenzuschläge, Definition der Überstunde.</li>
+        <li><a href="https://www.oesterreich.gv.at/de/Gesetzliche-Neuerungen/Bundesgesetzblatt/estg-ia-666" rel="noopener">oesterreich.gv.at: EStG-Novelle</a> – Feiertagsarbeit bis 400 €, 15 Überstunden bis 170 € im Jahr 2026, ab 2027 10 Stunden/120 €.</li>
+        <li><a href="https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/steuertarif-steuerabsetzbetraege/steuertarif-steuerabsetzbetraege.html" rel="noopener">BMF: Steuertarif 2026</a> – Tarifstufen 13.539 / 21.992 / 36.458 / 70.365 / 104.859 €.</li>
+        <li><a href="https://www.sozialversicherung.gv.at/cdscontent/?contentid=10007.904906" rel="noopener">Dachverband: Höchstbeitragsgrundlagen 2026</a> – 6.930 € monatlich.</li>
+      </ul>
+      <p class="small">Der Rechner ist ein Orientierungswerkzeug und keine Steuer- oder Rechtsberatung. Kollektivvertragliche Zuschläge, Sonderzahlungen und Absetzbeträge können das Ergebnis verändern. Stand: 4. Dezember 2026.</p>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><span class="brand-mark">€</span><span class="full">AktivPlus Rechner</span></a>
+        <p class="foot-note">Gratis-Rechner zu Überstunden, Weiterarbeit und Lohnnebenkosten in Österreich. Alles rechnet im Browser.</p>
+      </div>
+      <div>
+        <h3>Mehr</h3>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/de-rechner/">Deutsche Rechner</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/de-rechner/minijob-603-rechner.html">Minijob-Rechner 2026</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">Alle Gratis-Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Info</h3>
+        <ul><li><a href="privacy.html">Datenschutz</a></li><li><a href="#quellen">Quellen</a></li></ul>
+      </div>
+    </div>
+    <p class="foot-note">© 2026 AktivPlus Rechner · Stand 4. Dezember 2026 · Kein Angebot der öffentlichen Verwaltung.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(id){ return document.getElementById(id); };
+  var eur = new Intl.NumberFormat('de-AT', {style:'currency', currency:'EUR', minimumFractionDigits:2, maximumFractionDigits:2});
+  var eur0 = new Intl.NumberFormat('de-AT', {style:'currency', currency:'EUR', maximumFractionDigits:0});
+  function m(x){ return eur.format(x); }
+  function m0(x){ return eur0.format(x); }
+  var HBGL = 6930;
+
+  var YEARS = {
+    2026: {limitHours:15, cap:170, pool:400},
+    2027: {limitHours:10, cap:120, pool:400}
+  };
+
+  function tariff(x){
+    if (x <= 13539) return 0;
+    if (x <= 21992) return (x - 13539) * 0.20;
+    if (x <= 36458) return 1690.60 + (x - 21992) * 0.30;
+    if (x <= 70365) return 6030.40 + (x - 36458) * 0.40;
+    if (x <= 104859) return 19593.20 + (x - 70365) * 0.48;
+    if (x <= 1000000) return 36150.32 + (x - 104859) * 0.50;
+    return 483720.80 + (x - 1000000) * 0.55;
+  }
+  function marginal(x){
+    if (x <= 13539) return 0;
+    if (x <= 21992) return 0.20;
+    if (x <= 36458) return 0.30;
+    if (x <= 70365) return 0.40;
+    if (x <= 104859) return 0.48;
+    if (x <= 1000000) return 0.50;
+    return 0.55;
+  }
+
+  function readInputs(){
+    return {
+      gross: Math.max(0, +$('gross').value || 0),
+      hours: Math.max(1, +$('hours').value || 38.5),
+      ot: Math.max(0, +$('ot').value || 0),
+      rate: Math.max(0, +$('rate').value || 0),
+      special: Math.max(0, +$('special').value || 0),
+      specialOt: $('specialOt').checked,
+      year: +$('year').value,
+      pension: $('pension').checked,
+      svRate: Math.max(0, Math.min(30, +$('sv').value || 0))
+    };
+  }
+
+  function compute(o){
+    var Y = YEARS[o.year] || YEARS[2026];
+    var hourly = o.hours > 0 ? o.gross / (o.hours * 4.33) : 0;
+    var base = o.ot * hourly;
+    var surcharge = o.ot * hourly * (o.rate / 100);
+    var otTotal = base + surcharge;
+
+    var poolBase = o.special + (o.specialOt ? surcharge : 0);
+    var poolUsed = Math.min(Y.pool, poolBase);
+    var poolUsedByOt = o.specialOt ? Math.min(Y.pool, surcharge) : 0;
+
+    var separateFree = 0;
+    if (!o.specialOt){
+      var eligibleHours = Math.min(o.ot, Y.limitHours);
+      var eligibleRate = Math.min(o.rate, 50) / 100;
+      separateFree = Math.min(Y.cap, eligibleHours * hourly * eligibleRate);
+    }
+    var free = poolUsedByOt + separateFree;
+    var taxable = Math.max(0, otTotal - free);
+
+    var svRate = o.svRate;
+    if (o.year >= 2027 && o.pension) svRate = Math.max(0, svRate - 10.25);
+    var svWithOt = Math.min(HBGL, o.gross + otTotal) * (svRate / 100);
+    var svWithoutOt = Math.min(HBGL, o.gross) * (svRate / 100);
+    var sv = Math.max(0, svWithOt - svWithoutOt);
+
+    var annualGross = (o.gross + otTotal) * 12;
+    var annualSv = svWithOt * 12;
+    var annualTaxable = Math.max(0, annualGross - annualSv);
+    var freeAnnual = free * 12;
+    var taxBefore = tariff(annualTaxable);
+    var taxAfter = tariff(Math.max(0, annualTaxable - freeAnnual));
+    var taxSavingMonth = (taxBefore - taxAfter) / 12;
+    var taxOnTaxable = tariff(annualTaxable) - tariff(Math.max(0, annualTaxable - taxable * 12));
+    taxOnTaxable = taxOnTaxable / 12;
+
+    var net = otTotal - sv - taxOnTaxable;
+
+    var act = {bonus:0, freeMonth:0, pvSaving:0, taxSaving:0};
+    if (o.year >= 2027 && o.pension){
+      act.freeMonth = Math.min(1250, o.gross);
+      act.pvSaving = Math.min(HBGL, o.gross) * 0.1025;
+      var actAnnual = Math.max(0, annualGross - annualSv);
+      act.taxSaving = (tariff(actAnnual) - tariff(Math.max(0, actAnnual - act.freeMonth * 12))) / 12;
+      act.bonus = act.pvSaving + act.taxSaving;
+    }
+
+    return {
+      hourly: hourly, base: base, surcharge: surcharge, otTotal: otTotal,
+      svWithOt: svWithOt,
+      poolUsed: poolUsed, poolUsedByOt: poolUsedByOt, separateFree: separateFree, free: free,
+      taxable: taxable, sv: sv, tax: taxOnTaxable, net: net,
+      taxSaving: taxSavingMonth, marginal: marginal(annualTaxable),
+      act: act, year: o.year, svRate: svRate, Y: Y
+    };
+  }
+
+  function render(){
+    var o = readInputs(), c = compute(o), Y = c.Y;
+    var totalAdvantage = (c.free * c.marginal) + c.act.bonus;
+
+    $('ansFree').textContent = m(c.free);
+    $('ansText').innerHTML = 'Von <b>' + m(c.otTotal) + '</b> Überstundenentgelt bleiben ' + m(c.free)
+      + ' steuerfrei (Grenzsteuersatz ' + Math.round(c.marginal * 100) + ' %). '
+      + 'Netto vom Überstundenentgelt: <b>' + m(c.net) + '</b>'
+      + (c.act.bonus > 0 ? ', dazu kommen ' + m(c.act.bonus) + ' aus der Aktivpension.' : '.');
+
+    $('bigNet').textContent = m(totalAdvantage);
+    $('bigSub').textContent = c.act.bonus > 0 ? 'Steuerbefreiung plus Aktivpension, pro Monat' : 'Steuerersparnis aus der Steuerbefreiung, pro Monat';
+    $('bigPill').textContent = o.year + ' · ' + Y.limitHours + ' Std. / ' + m0(Y.cap) + ' steuerfrei';
+
+    $('kOt').textContent = m(c.otTotal);
+    $('kFree').textContent = m(c.free);
+    $('kExtra').textContent = m(c.net);
+
+    $('rHourly').textContent = m(c.hourly);
+    $('rHourlyNote').textContent = m0(o.gross) + ' ÷ (' + o.hours + ' × 4,33)';
+    $('rBase').textContent = m(c.base);
+    $('rBaseNote').textContent = o.ot + ' Std. × ' + m(c.hourly);
+    $('rSur').textContent = m(c.surcharge);
+    $('rFree').textContent = m(c.free);
+    $('rFreeNote').textContent = c.separateFree > 0
+      ? Y.limitHours + ' Stunden, max. 50 %, max. ' + m0(Y.cap) + ' = ' + m(c.separateFree) + (c.poolUsedByOt > 0 ? ' + ' + m(c.poolUsedByOt) + ' aus § 68 Abs. 1' : '')
+      : (c.poolUsedByOt > 0 ? 'aus dem 400-€-Freibetrag (§ 68 Abs. 1)' : 'keine Überstunden begünstigt');
+    $('rTaxable').textContent = m(c.taxable);
+    $('rSv').textContent = '−' + m(c.sv);
+    $('rSvNote').textContent = c.svRate.toFixed(2) + ' % Dienstnehmeranteil' + (o.year >= 2027 && o.pension ? ' (ohne PV-Beitrag)' : '');
+    $('rTax').textContent = '−' + m(c.tax);
+    $('rTaxNote').textContent = 'Grenzsteuersatz ' + Math.round(c.marginal * 100) + ' % auf ' + m(c.taxable);
+    $('rNet').textContent = m(c.net);
+    $('rAct').textContent = c.act.bonus > 0 ? '+' + m(c.act.bonus) : '–';
+    $('rActNote').textContent = c.act.bonus > 0
+      ? 'Freibetrag ' + m(c.act.freeMonth) + '/Monat + PV-Beitrag ' + m(c.act.pvSaving)
+      : 'erst ab 2027 und ab dem Regelpensionsalter';
+
+    var pct = Math.min(100, Math.round(c.poolUsed / 400 * 100));
+    $('poolBar').style.width = pct + '%';
+    $('poolUsed').textContent = m(c.poolUsed) + ' genutzt (' + pct + ' %)';
+
+    $('calcNote').innerHTML = 'Von ' + o.ot + ' Überstunden sind ' + (c.separateFree > 0 ? Math.min(o.ot, Y.limitHours) + ' begünstigt' : 'keine über den 15-Stunden-Topf begünstigt')
+      + '. Der Rest des Zuschlags und der ganze Grundlohn werden normal versteuert. Steuerfrei = ' + m(c.free) + ' von ' + m(c.surcharge) + ' Zuschlag.';
+
+    $('footYear').textContent = o.year + ' · ' + Y.limitHours + ' Stunden / ' + m0(Y.cap) + ' steuerfrei';
+    renderCompare(o);
+  }
+
+  function renderCompare(o){
+    var a = compute(Object.assign({}, o, {year:2026}));
+    var b = compute(Object.assign({}, o, {year:2027}));
+    var rows = [
+      ['Steuerfreier Zuschlag', a.free, b.free],
+      ['Sozialversicherung', -a.sv, -b.sv],
+      ['Lohnsteuer auf den steuerpflichtigen Teil', -a.tax, -b.tax],
+      ['Netto vom Überstundenentgelt', a.net, b.net]
+    ];
+    var html = rows.map(function(r){
+      return '<tr' + (r[0].indexOf('Netto') === 0 ? ' class="total"' : '') + '><td>' + r[0] + '</td><td class="r">' + m(r[1]) + '</td><td class="r">' + m(r[2]) + '</td><td class="r">' + (r[2] - r[1] >= 0 ? '+' : '') + m(r[2] - r[1]) + '</td></tr>';
+    }).join('');
+    html += '<tr><td>Aktivpensions-Bonus</td><td class="r">–</td><td class="r">' + (b.act.bonus > 0 ? '+' + m(b.act.bonus) : '–') + '</td><td class="r">' + (b.act.bonus > 0 ? '+' + m(b.act.bonus) : '–') + '</td></tr>';
+    $('cmpBody').innerHTML = html;
+  }
+
+  $('resetBtn').addEventListener('click', function(){
+    $('gross').value = 3500; $('hours').value = 38.5; $('ot').value = 12; $('rate').value = 50;
+    $('special').value = 0; $('specialOt').checked = false; $('year').value = '2026';
+    $('pension').checked = false; $('sv').value = 18.07;
+    document.querySelectorAll('.chip').forEach(function(b){ b.classList.remove('is-on'); });
+    render();
+  });
+
+  document.querySelectorAll('.chips').forEach(function(box){
+    var target = box.getAttribute('data-target');
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('.chip'); if (!b) return;
+      $(target).value = b.getAttribute('data-v');
+      box.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      render();
+    });
+  });
+
+  ['gross','hours','ot','rate','special','year','pension','sv','specialOt'].forEach(function(id){
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+
+  $('copyBtn').addEventListener('click', function(){
+    var o = readInputs(), c = compute(o);
+    var lines = [
+      'Überstunden & Aktivpension ' + o.year,
+      'Monatsbrutto ' + m0(o.gross) + ' · ' + o.hours + ' Wochenstunden · ' + o.ot + ' Überstunden zu ' + o.rate + ' %',
+      'Überstundenentgelt: ' + m(c.otTotal),
+      'Steuerfrei: ' + m(c.free) + ' (Grenzsteuersatz ' + Math.round(c.marginal * 100) + ' %)',
+      'SV: −' + m(c.sv) + ' · Lohnsteuer: −' + m(c.tax),
+      'Netto vom Überstundenentgelt: ' + m(c.net),
+      c.act.bonus > 0 ? 'Aktivpensions-Bonus: +' + m(c.act.bonus) + ' pro Monat' : 'Aktivpension: nicht anwendbar',
+      'Geprüft 4. Dezember 2026 · jwrkh0943-ctrl.github.io/at-calc/'
+    ];
+    var text = lines.join('\n');
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        $('copyBtn').textContent = 'Kopiert';
+        setTimeout(function(){ $('copyBtn').textContent = 'Ergebnis kopieren'; }, 1800);
+      });
+    } else {
+      window.prompt('Kopieren', text);
+    }
+  });
+
+  window.ATCalc = {compute: compute, tariff: tariff, marginal: marginal, YEARS: YEARS, HBGL: HBGL};
+
+  var q = new URLSearchParams(location.search);
+  if (q.get('gross')) $('gross').value = q.get('gross');
+  if (q.get('hours')) $('hours').value = q.get('hours');
+  if (q.get('ot')) $('ot').value = q.get('ot');
+  if (q.get('rate')) $('rate').value = q.get('rate');
+  if (q.get('special')) $('special').value = q.get('special');
+  if (q.get('year')) $('year').value = q.get('year');
+  if (q.get('pension') === '1') $('pension').checked = true;
+  if (q.get('sv')) $('sv').value = q.get('sv');
+  if (q.get('specialot') === '1') $('specialOt').checked = true;
+  render();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+  data-lang="de"
+  data-report-target="#result"
+  data-cta-href="https://jwrkh0943-ctrl.github.io/"
+  data-cta-label="Weitere Gratis-Rechner"
+  data-cta-note="Ohne Anmeldung, rechnet im Browser"></script>
+</body>
+</html>
