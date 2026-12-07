@@ -47,8 +47,6 @@ jobs:
                 -e 's#jwrkh0943-ctrl\.github\.io#rulecalc.io#g'
             fi
           }
-          # Several workflows push to the same main. On a rejected push, start
-          # again from the fresh remote head and re-apply the rewrite.
           for attempt in 1 2 3 4 5; do
             rewrite
             git add -A
@@ -57,7 +55,7 @@ jobs:
             if git diff --cached --quiet; then echo "no changes"; exit 0; fi
             git commit -m "Point canonical, OG, sitemap and llms URLs at rulecalc.io"
             if git push; then echo "pushed (attempt $attempt)"; exit 0; fi
-            echo "push rejected (attempt $attempt) - resetting to origin/main and re-applying"
+            echo "push rejected (attempt $attempt) - resetting to origin/main and re-applying the rewrite"
             git fetch -q origin main
             git reset -q --hard FETCH_HEAD
             sleep $((attempt * 5))
