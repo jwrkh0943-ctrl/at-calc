@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: rulecalc-seo-funnel
+  group: rulecalc-main-write
   cancel-in-progress: false
 
 jobs:
@@ -132,13 +132,23 @@ jobs:
           python3 /tmp/adsense_snippet.py
       - name: Commit changed pages
         run: |
+          set -u
           git config user.name "jwrkh0943-ctrl"
           git config user.email "jwrkh0943@gmail.com"
-          git add -A
-          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "AdSense: add adsbygoogle loader to pages missing it"
-          for i in 1 2 3; do
-            if git push; then exit 0; fi
-            git pull --rebase origin main
+          # Several workflows push to the same main. On a rejected push, start
+          # again from the fresh remote head and re-apply (the step is
+          # idempotent) instead of failing the run.
+          for attempt in 1 2 3 4 5; do
+            python3 /tmp/adsense_snippet.py
+            git add -A
+            # Never commit workflow files: such a push is rejected.
+            git reset -q -- .github/workflows 2>/dev/null || true
+            if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+            git commit -m "AdSense: add adsbygoogle loader to pages missing it"
+            if git push; then echo "pushed (attempt $attempt)"; exit 0; fi
+            echo "push rejected (attempt $attempt) - resetting to origin/main and re-applying"
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            sleep $((attempt * 5))
           done
           exit 1
