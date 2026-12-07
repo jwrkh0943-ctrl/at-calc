@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<title>Überstunden 2026/2027: 15 Stunden und 170 Euro bis Jahresende, ab 2027 zehn und 120</title>
+<meta name="description" content="2026 bleiben die ersten 15 Überstunden bis 170 Euro Zuschlag steuerfrei — das ganze Kalenderjahr, nicht nur das erste Halbjahr. Ab 1. Jänner 2027 sind es zehn Überstunden und 120 Euro. Dazu der Aktivitätsfreibetrag für Personen ab dem Regelpensionsalter: 1.250 Euro im Monat und kein Pensionsversicherungsbeitrag. Was das netto bedeutet.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8c2f39">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238c2f39'/%3E%3Ctext x='32' y='45' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E2%82%AC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+  :root{--brand:#8c2f39;--brand-dark:#77262f;--brand-soft:#f8ebec;--accent:#1d5f74;--accent-soft:#e8f2f6}
+  @media (prefers-color-scheme: dark){:root{--brand:#f0a3aa;--brand-dark:#d98b93;--brand-soft:#2a1417;--accent:#7fc6dc;--accent-soft:#0f2630}}
+  .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--ink-2);font-weight:600}
+  .badge b{color:var(--brand);font-weight:800}
+  .two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+  @media(max-width:640px){.two-col{grid-template-columns:1fr}}
+  .stat-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+  .stat-card .t{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--sub)}
+  .stat-card .v{font-size:25px;font-weight:820;letter-spacing:-.03em;margin-top:4px}
+  .stat-card .n{font-size:12.5px;color:var(--sub);margin-top:4px;line-height:1.5}
+  .bar-track{height:10px;border-radius:999px;background:var(--bg-soft);overflow:hidden;margin-top:10px;border:1px solid var(--line)}
+  .bar-fill{height:100%;background:linear-gradient(90deg,var(--brand),var(--accent));width:0}
+  .bar-legend{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub);margin-top:4px}
+  #calcNote{display:block}
+  .tag{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+</style>
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<a class="skip" href="./#calc">Zum Rechner</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">€</span><span class="full">AktivPlus Rechner</span></a>
+    <nav class="nav" aria-label="Hauptmenü">
+      <a href="./#calc" aria-current="page">Rechner</a>
+      <a href="./#regeln" class="opt">Regeln</a>
+      <a href="./#aktivpension" class="opt">Aktivpension</a>
+      <a href="./#faq">FAQ</a>
+      <a href="./#quellen">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Österreich · Geprüft am 7. Dezember 2026</span>
+  <h1>Überstunden: 2026 noch 15 Stunden, ab 2027 zehn</h1>
+  <p class="lede">2026 sind die ersten 15 Überstunden im Monat mit bis zu 170 Euro Zuschlag steuerfrei — und zwar das ganze Kalenderjahr. Ab 1. Jänner 2027 sinkt die Begünstigung auf die ersten zehn Überstunden und höchstens 120 Euro. Sozialversicherung wird auf beides weiterhin gezahlt. Wer die Jahre verwechselt, rechnet den Effekt um mehr als das Doppelte falsch.</p>
+  <nav class="g-nav" aria-label="Seiten des Guides">
+    <a href="./">Rechner</a>
+    <a href="./ueberstunden-2027-guide.html" aria-current="page">Guide</a>
+    <a href="./ueberstunden-2027-beispiele.html">Rechenbeispiele</a>
+    <a href="./ueberstunden-2027-fragen.html">Fragen</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose" id="zwei-toepfe">
+  <h2>Zwei Töpfe, zwei Regeln</h2>
+  <p>§ 68 EStG 1988 kennt zwei voneinander unabhängige Begünstigungen. Wer sie zusammenwirft, rechnet falsch.</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th></th><th>Abs 1 — ein gemeinsamer Topf</th><th>Abs 2 — nur Überstunden</th></tr></thead>
+    <tbody>
+      <tr><td>Inhalt</td><td>Schmutz-, Erschwernis- und Gefahrenzulagen, Zuschläge für Sonn-, Feiertags- und Nachtarbeit samt dazugehörigen Überstundenzuschlägen, Feiertagsarbeitsentgelt</td><td>Normale Überstundenzuschläge</td></tr>
+      <tr><td>Grenze</td><td>insgesamt 400 Euro monatlich (600 Euro bei überwiegender Nachtarbeit)</td><td>2026: erste 15 Überstunden, höchstens 50 % des Grundlohns, insgesamt höchstens 170 Euro monatlich; ab 2027: erste 10 Überstunden, höchstens 120 Euro</td></tr>
+      <tr><td>Gilt seit</td><td>unverändert</td><td>2026 durchgehend 15 Stunden / 170 Euro (§ 124b Z 440 lit. c, BGBl I 4/2026); ab 1. Jänner 2027 die Dauerregel des § 68 Abs 2 mit 10 Stunden / 120 Euro</td></tr>
+    </tbody>
+  </table></div>
+  <p>Die beiden Töpfe werden addiert, aber nicht vermischt: Ein Nachtzuschlag verbraucht den 400-Euro-Topf, ein normaler Überstundenzuschlag den Überstunden-Topf — 2026 mit 170 Euro, ab 2027 mit 120 Euro Obergrenze. Wer beides bekommt, kann beide Grenzen ausschöpfen.</p>
+  <div class="g-note"><b>Steuerfrei ist nicht beitragsfrei.</b> Überstundenzuschläge sind nach § 68 Abs 2 lohnsteuerfrei, aber zur Gänze sozialversicherungspflichtig. Von einem steuerfreien Zuschlag bleiben also nicht 100 %, sondern rund 82 % netto, weil der Dienstnehmeranteil zur Sozialversicherung weiterläuft. Der Rechner auf dieser Seite zieht das ab, bevor er das Netto zeigt.</p>
+</section>
+
+<section class="g-sec g-prose" id="wieviel">
+  <h2>Wie viel von den 170 Euro wirklich ankommt</h2>
+  <p>Der steuerfreie Betrag ist nicht der Zuschlag, sondern der Zuschlag bis zur Grenze. Bei einem Bruttogehalt von 3.500 Euro und 38,5 Wochenstunden beträgt der Stundenlohn rund 21 Euro. Ein 50-prozentiger Zuschlag ergibt 10,50 Euro pro Überstunde — zehn davon sind 104,98 Euro, und dieser Betrag bleibt in beiden Jahren steuerfrei, weil er unter 120 und unter 170 Euro liegt.</p>
+  <p>Die Betragsgrenze wird erst ab einem höheren Zuschlag interessant. Bei 12 Überstunden und einem Stundenlohn von 27 Euro ergibt ein 50-prozentiger Zuschlag 161,96 Euro. 2026 sind davon alle 161,96 Euro steuerfrei, weil sie unter 170 Euro liegen; 2027 sind es nur 120 Euro, die restlichen 41,96 Euro wandern in die Bemessungsgrundlage. Bei 100 % Zuschlag und 10 Überstunden sind von 209,95 Euro in beiden Jahren höchstens 104,98 Euro steuerfrei — hier bremst nicht die Betragsgrenze, sondern die 50-Prozent-Grenze des Grundlohns.</p>
+  <p>Der zweite Effekt ist die Stundenbegrenzung, und sie trifft erst 2027. Wer 15 Überstunden macht, hat 2026 die Zuschläge auf alle 15 Stunden steuerfrei, solange die 170 Euro nicht überschritten werden. Ab 2027 sind es nur noch die ersten zehn: Bei 3.500 Euro brutto bleiben 2026 157,46 Euro steuerfrei, 2027 nur 104,98 Euro — 52,48 Euro Unterschied, und nach Sozialversicherung und Steuer rund 16 Euro netto pro Monat.</p>
+</section>
+
+<section class="g-sec g-prose" id="tarif">
+  <h2>Warum der Steuervorteil vom Grenzsteuersatz abhängt</h2>
+  <p>Die Steuerfreiheit wirkt nicht mit einem festen Prozentsatz, sondern mit dem Grenzsteuersatz des Jahres. Der Tarif 2026/2027 verläuft in Stufen:</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th class="r">Zu versteuerndes Einkommen bis</th><th class="r">Grenzsteuersatz</th></tr></thead>
+    <tbody>
+      <tr><td class="r">13 539 €</td><td class="r">0 %</td></tr>
+      <tr><td class="r">21 992 €</td><td class="r">20 %</td></tr>
+      <tr><td class="r">36 458 €</td><td class="r">30 %</td></tr>
+      <tr><td class="r">70 365 €</td><td class="r">40 %</td></tr>
+      <tr><td class="r">104 859 €</td><td class="r">48 %</td></tr>
+      <tr><td class="r">1 000 000 €</td><td class="r">50 %</td></tr>
+      <tr><td class="r">darüber</td><td class="r">55 %</td></tr>
+    </tbody>
+  </table></div>
+  <p>Bei 3.500 Euro brutto liegt das Jahreseinkommen nach Sozialversicherung in der 40-Prozent-Stufe; 104,98 Euro steuerfrei sind damit rund 42 Euro Steuerersparnis im Monat. Bei einem niedrigeren Einkommen in der 30-Prozent-Stufe sind es rund 31 Euro, bei einem sehr niedrigen Einkommen unter 13.539 Euro gar nichts — dort fällt ohnehin keine Steuer an, und die Steuerfreiheit hat keinen Effekt. Genau deshalb ist die Begünstigung für Teilzeitkräfte mit geringem Einkommen praktisch wertlos.</p>
+</section>
+
+<section class="g-sec g-prose" id="aktivpension">
+  <h2>Aktivpension: 1.250 Euro und kein Pensionsbeitrag</h2>
+  <p>Ab 1. Jänner 2027 gibt es für Personen, die das Regelpensionsalter erreicht haben und weiterarbeiten, zwei Entlastungen. Erstens entfällt der <b>Dienstnehmerbeitrag zur Pensionsversicherung</b> zur Gänze: Der Beitragssatz sinkt von 22,8 % auf 12,55 %, es bleibt der Dienstgeberanteil. Für gewerbliche Selbständige sinkt der Satz von 18,5 % auf 10,18 %. Zweitens kommt ein steuerlicher <b>Aktivitätsfreibetrag nach § 105a EStG</b> von bis zu 1.250 Euro pro Monat, höchstens 15.000 Euro im Jahr.</p>
+  <p>Der Freibetrag gilt für aktive Erwerbseinkünfte, nicht für Pensionen, und nur für Monate mit begünstigten Einkünften — neun Monate Arbeit ergeben höchstens 11.250 Euro. Bereits nach § 67 oder § 68 begünstigte Bezüge sind ausgenommen; soweit sie die dortigen Grenzen überschreiten, können sie im Rahmen des Freibetrags berücksichtigt werden.</p>
+  <p>In Summe ist das für eine arbeitende Person über dem Regelpensionsalter deutlich mehr als die Überstundenregelung. Bei 3.000 Euro brutto zeigt der Rechner rund 307 Euro ersparten Pensionsbeitrag und rund 363 Euro Steuerersparnis — zusammen etwa 670 Euro im Monat.</p>
+</section>
+
+<section class="g-sec g-prose" id="lohnverrechnung">
+  <h2>Wie sich die Grenze in der Lohnverrechnung zeigt</h2>
+  <p>In der Praxis prüft die Lohnverrechnung zwei Dinge getrennt: ob die Überstunden tatsächlich geleistet wurden und wie hoch der Zuschlag ist. Die Steuerfreiheit setzt voraus, dass im Kalenderjahr zumindest durchschnittlich jenes monatliche Ausmaß an Überstunden geleistet wird, das begünstigt wird — 2026 also im Schnitt 15 Überstunden im Monat, ab 2027 zehn. Wer nur in einzelnen Monaten viele Überstunden macht und in anderen keine, kann die Begünstigung daher nicht einfach auf die starken Monate konzentrieren.</p>
+  <p>Zweitens ist der Grundlohn die Bezugsbasis: 50 Prozent des Grundlohns ist die Obergrenze für den begünstigten Zuschlagssatz, nicht 50 Prozent des Überstundenentgelts. Ein Zuschlag von 100 Prozent wird daher immer nur zur Hälfte von der Begünstigung erfasst, der Rest ist nach Abs 3 zu versteuern.</p>
+  <p>Drittens gilt die Begünstigung nur für Zuschläge, nicht für den Grundlohn der Überstunden. Die begünstigten Überstunden selbst sind immer voll steuer- und beitragspflichtig — die 170 Euro im Jahr 2026 und die 120 Euro ab 2027 beziehen sich ausschließlich auf den Zuschlagsteil. Wer das verwechselt, erwartet eine Entlastung, die es nie gab, und wundert sich über die Lohnabrechnung.</p>
+  <p>Viertens ist die Grenze eine Monatsgrenze ohne Übertrag. Nicht ausgeschöpfte Beträge verfallen am Monatsende; es gibt kein Jahressammelkonto wie bei der Aktivpension, die mit 15.000 Euro im Jahr einen Jahresrahmen hat. Für Arbeitnehmer mit stark schwankenden Überstunden ist das ein Grund, die Verteilung über das Jahr mit dem Arbeitgeber zu besprechen — nicht die Höhe, sondern den Zeitpunkt.</p>
+</section>
+
+<section class="g-sec g-prose" id="rechnen">
+  <h2>Was der Rechner macht</h2>
+  <p>Er ermittelt den Stundenlohn aus Monatsbrutto geteilt durch Wochenstunden mal 4,33, berechnet Grundlohn und Zuschlag getrennt, wendet die Grenzen des gewählten Jahres an, zieht die Sozialversicherung auf dem gesamten Überstundenentgelt ab (Basis 6.930 Euro Höchstbeitragsgrundlage) und versteuert den nicht begünstigten Teil mit dem Tarif. Die Aktivpension wird nur ab 2027 und nur mit gesetztem Häkchen berücksichtigt.</p>
+  <p>Rechnen Sie Ihren Fall im <a href="./">Rechner</a> durch, sehen Sie <a href="./ueberstunden-2027-beispiele.html">fünf Rechenbeispiele</a> und lesen Sie die <a href="./ueberstunden-2027-fragen.html">Fragen</a> zu Nachtarbeit, Teilzeit und dem Wechsel von 2026 auf 2027.</p>
+</section>
+
+<section class="g-sec g-prose" id="quellen">
+  <h2>Quellen</h2>
+  <ul class="g-src">
+    <li><a href="https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_I_4/BGBLA_2026_I_4.html" rel="noopener">BGBl I Nr. 4/2026 — EStG-Novelle (Feiertagsarbeitsentgelt, Überstunden 2026)</a>: § 68 Abs 1 in der Fassung ab 1. Jänner 2026 und § 124b Z 440 lit. c, der für Lohnzahlungszeiträume bis 31. Dezember 2026 die ersten 15 Überstunden bis 170 Euro steuerfrei stellt.</li>
+    <li><a href="https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR40278426/NOR40278426.html" rel="noopener">RIS — § 68 EStG 1988 (zuletzt geändert durch BGBl I Nr. 43/2026)</a>: 400-Euro-Topf in Abs 1, die Dauerregel mit zehn Überstunden und höchstens 120 Euro in Abs 2, Tarifversteuerung des Überschießenden in Abs 3. BGBl I Nr. 43/2026 (Budgetmaßnahmengesetz 2026) betrifft § 68 Abs 1 und die Mitarbeiterprämie, nicht die Überstundengrenze 2026.</li>
+    <li><a href="https://www.bmf.gv.at/themen/steuern/aktivpension.html" rel="noopener">BMF — Aktivpension, FAQ zum Aktivitätsfreibetrag</a>: 1.250 Euro pro Monat und 15.000 Euro pro Jahr nach § 105a EStG, Voraussetzungen, Nichtanwendbarkeit auf Pensionen und auf bereits nach § 67/§ 68 begünstigte Bezüge.</li>
+    <li><a href="https://www.sozialministerium.gv.at/Themen/Soziales/Sozialversicherung/Aktivpension.html" rel="noopener">Sozialministerium — Aktivpension</a>: Entfall des Dienstnehmerbeitrags zur Pensionsversicherung, Beitragssätze 22,8 % → 12,55 % bei Dienstnehmern, 18,5 % → 10,18 % bei gewerblichen Selbständigen.</li>
+  </ul>
+  <p class="g-small">Allgemeine Information, keine steuerliche Beratung. Für Lohnzahlungszeiträume vom 1. Jänner bis 31. Dezember 2026 gelten nach § 124b Z 440 lit. c (BGBl I 4/2026) die ersten 15 Überstunden bis 170 Euro; ab 1. Jänner 2027 gilt die Dauerregel des § 68 Abs 2 mit zehn Stunden und 120 Euro. Stand: 7. Dezember 2026.</p>
+</section>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><span class="brand-mark">€</span><span class="full">AktivPlus Rechner</span></a>
+        <p class="foot-note">Gratis-Rechner zu Überstunden, Weiterarbeit und Lohnnebenkosten in Österreich. Alles rechnet im Browser.</p>
+      </div>
+      <div>
+        <h3>Mehr</h3>
+        <ul>
+          <li><a href="https://rulecalc.io/de-rechner/">Deutsche Rechner</a></li>
+          <li><a href="https://rulecalc.io/de-rechner/minijob-603-rechner.html">Minijob-Rechner 2026</a></li>
+          <li><a href="https://rulecalc.io/">Alle Gratis-Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Info</h3>
+        <ul><li><a href="privacy.html">Datenschutz</a></li><li><a href="#quellen">Quellen</a></li></ul>
+      </div>
+    </div>
+    <p class="foot-note">© 2026 AktivPlus Rechner · Stand 4. Dezember 2026 · Kein Angebot der öffentlichen Verwaltung.</p>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Site information" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">About</a> &middot; <a href="https://rulecalc.io/en/terms.html">Terms</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contact</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Vorlagen &amp; Rätselbücher im Shop</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>
